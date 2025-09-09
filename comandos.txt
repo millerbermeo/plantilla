@@ -1,0 +1,19 @@
+---------- DEBO COMPILAR CON npm run build ------
+ANTES DE EJECUTAR MIGRACIONES O SEEDERS
+
+# Generar migración a partir de la entidad User
+npm run migration:generate
+
+# Ejecutar migraciones
+npm run migration:run
+
+# Revertir última migración
+npm run migration:revert
+
+
+# Ejecutar seeders
+npm run seed
+
+#especifico
+npm run seed:user
+
